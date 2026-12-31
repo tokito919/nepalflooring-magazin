@@ -1,1 +1,0 @@
-import{a,o,t,y as r}from"./cart.D006qFg9.js";var i=(new URLSearchParams(location.search).get(`q`)??``).trim(),e=24,n=async()=>{let n=r(await o(),i);t(`#r`).textContent=i?`„${i}“: ${n.length} ${n.length===1?`продукт`:`продукта`}`:`Напиши какво търсиш в лупата горе.`,t(`#g`).innerHTML=n.slice(0,e).map(a).join(``),t(`#mo`).hidden=n.length<=e};t(`#mo`).onclick=()=>{e+=24,n()},n();
